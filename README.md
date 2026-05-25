@@ -90,4 +90,5 @@ Cluster mall customers based on spending habits and propose marketing strategies
 
 ---
 
-*Author: [Your Name] | Task 2 — AI/ML Internship*
+
+
